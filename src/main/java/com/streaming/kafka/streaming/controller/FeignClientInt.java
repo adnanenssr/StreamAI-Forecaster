@@ -14,7 +14,7 @@ public interface FeignClientInt {
     public Map<String , CoinPriceDto> getPrices (
             @RequestParam("ids") String ids ,
             @RequestParam("vs_currencies") String vs_currencies ,
-            @RequestParam("x_cg_demo_api_key") String key ) ;
+            @RequestParam("CG-LJALCAa4YUSPehzngQPcjBmL") String key ) ;
 
 
 }
